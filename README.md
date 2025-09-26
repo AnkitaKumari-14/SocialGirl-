@@ -18,3 +18,6 @@ Usage
 cd backend && npm start
 cd frontend && npm start
 Open in browser: http://localhost:3001
+
+
+you can study from: https://www.youtube.com/watch?v=mKvwVv1XHx4&t=959s
